@@ -1,0 +1,5 @@
+location            = "EastUS"
+resource_group_name = "rg-app-db"
+prefix              = "demo"
+admin_username      = "azureuser"
+admin_public_key    = "ssh-rsa AAAA...your_ssh_public_key_here"
